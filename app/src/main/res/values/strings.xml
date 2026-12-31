@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMARS Control</string>
+
+    <!-- First screen -->
+    <string name="searching">Where is my robot?</string>
+    <string name="searching_hint">Turn it on with the switch at the back. I am looking for it on the Wi-Fi.</string>
+    <string name="found">Here it is!</string>
+    <string name="found_hint">Your robot is connected and ready to go.</string>
+    <string name="missing">I can\'t find it</string>
+    <string name="missing_hint">Check that it is on and that your phone is on the same Wi-Fi.</string>
+    <string name="drive">Drive</string>
+    <string name="search_again">Search again</string>
+    <string name="simulation">Try without the robot</string>
+    <string name="type_address">Type its address</string>
+    <string name="address_help">Address shown in the Arduino Serial Monitor after “Camera Ready!”.</string>
+    <string name="bad_address">This address is not valid. Example: 192.168.1.42</string>
+
+    <!-- Driving screen -->
+    <string name="back">Back</string>
+    <string name="stop">STOP</string>
+    <string name="tip">Push the robot: up goes forward, down goes backward. Let go and it stops.</string>
+    <string name="follow">Follow a red object</string>
+    <string name="follow_stop">Stop following</string>
+    <string name="ready">Connected</string>
+    <string name="simulation_on">Simulation</string>
+    <string name="connecting">Connecting…</string>
+    <string name="waiting_camera">Waiting for the camera…</string>
+    <string name="link_lost">Link lost, trying again…</string>
+    <string name="motors_off">Motors are disabled in the Arduino code</string>
+    <string name="chase_searching">Looking for something red…</string>
+    <string name="chase_tracking">I see it, here I go</string>
+    <string name="chase_caught">Got it!</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="set_reverse">My robot goes backward instead of forward</string>
+    <string name="set_swap">My robot turns the wrong way</string>
+    <string name="set_flip">The camera image is upside down</string>
+    <string name="set_whole">Show the whole camera image</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMARS Control</string>
+
+    <string name="searching">Où est mon robot ?</string>
+    <string name="searching_hint">Allumez-le avec l\'interrupteur à l\'arrière. Je le cherche sur le Wi-Fi.</string>
+    <string name="found">Le voilà !</string>
+    <string name="found_hint">Votre robot est connecté et prêt à partir.</string>
+    <string name="missing">Je ne le trouve pas</string>
+    <string name="missing_hint">Vérifiez qu\'il est allumé et que le téléphone est sur le même Wi-Fi.</string>
+    <string name="drive">Piloter</string>
+    <string name="search_again">Chercher encore</string>
+    <string name="simulation">Essayer sans robot</string>
+    <string name="type_address">Saisir son adresse</string>
+    <string name="address_help">Adresse affichée dans le Moniteur série Arduino après « Camera Ready! ».</string>
+    <string name="bad_address">Cette adresse n\'est pas valide. Exemple : 192.168.1.42</string>
+
+    <string name="back">Retour</string>
+    <string name="stop">STOP</string>
+    <string name="tip">Poussez le robot : en haut il avance, en bas il recule. Lâchez, il s\'arrête.</string>
+    <string name="follow">Suivre un objet rouge</string>
+    <string name="follow_stop">Arrêter le suivi</string>
+    <string name="ready">Connecté</string>
+    <string name="simulation_on">Simulation</string>
+    <string name="connecting">Connexion…</string>
+    <string name="waiting_camera">En attente de la caméra…</string>
+    <string name="link_lost">Liaison perdue, nouvel essai…</string>
+    <string name="motors_off">Moteurs désactivés dans le code Arduino</string>
+    <string name="chase_searching">Je cherche du rouge…</string>
+    <string name="chase_tracking">Je le vois, j\'y vais</string>
+    <string name="chase_caught">Je l\'ai trouvé !</string>
+
+    <string name="settings">Réglages</string>
+    <string name="set_reverse">Mon robot recule au lieu d\'avancer</string>
+    <string name="set_swap">Mon robot tourne du mauvais côté</string>
+    <string name="set_flip">L\'image de la caméra est à l\'envers</string>
+    <string name="set_whole">Afficher toute l\'image de la caméra</string>
+</resources>

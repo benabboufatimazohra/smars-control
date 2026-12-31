@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The colours of the real robot. Red is kept for STOP and for the object to follow. -->
+    <color name="sky">#DCE6FB</color>
+    <color name="blue">#1F4FE0</color>
+    <color name="ink">#131C3F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="red">#E02B3C</color>
+</resources>
