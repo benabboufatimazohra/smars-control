@@ -6,6 +6,8 @@ Un seul contrôle : un petit robot que l'on pousse avec le pouce.
 ![Accueil : le robot est trouvé](docs/accueil.png)
 ![Simulation : le robot suit une balle rouge](docs/simulation.png)
 
+**[Télécharger l'application (APK)](https://github.com/benabboufatimazohra/smars-control/raw/main/apk/SMARS-Control.apk)** : Android 8 ou plus récent.
+
 ## Fonctions
 
 - Recherche automatique du robot sur le Wi-Fi
