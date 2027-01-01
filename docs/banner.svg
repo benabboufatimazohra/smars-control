@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="SMARS Control: drive a real robot with your thumb">
+  <rect width="1200" height="320" rx="20" fill="#DCE6FB"/>
+  <path d="M0 250h1200v50a20 20 0 0 1-20 20H20a20 20 0 0 1-20-20z" fill="#A5B6DF"/>
+  <rect y="240" width="1200" height="10" fill="#F4F7FF"/>
+  <ellipse cx="1060" cy="276" rx="52" ry="8" fill="#6F84B8"/>
+  <circle cx="1060" cy="222" r="52" fill="#C01F30"/><circle cx="1050" cy="212" r="39" fill="#E02B3C"/>
+  <path d="M994 180v-22h22M1126 180v-22h-22M994 264v22h22M1126 264v22h-22" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  <svg x="40" y="22" width="280" height="276" viewBox="180 130 860 830">
+    <rect x="227" y="904" width="767" height="44" rx="22" fill="#6F84B8"/>
+    <rect x="208" y="515" width="165" height="408" rx="50" fill="#131C3F"/><rect x="848" y="515" width="165" height="408" rx="50" fill="#131C3F"/>
+    <rect x="202" y="521" width="176" height="66" rx="18" fill="#FFFFFF"/><rect x="268" y="537" width="44" height="34" rx="9" fill="#DCE6FB"/>
+    <rect x="843" y="521" width="176" height="66" rx="18" fill="#FFFFFF"/><rect x="909" y="537" width="44" height="34" rx="9" fill="#DCE6FB"/>
+    <rect x="202" y="603" width="176" height="66" rx="18" fill="#FFFFFF"/><rect x="268" y="619" width="44" height="34" rx="9" fill="#DCE6FB"/>
+    <rect x="843" y="603" width="176" height="66" rx="18" fill="#FFFFFF"/><rect x="909" y="619" width="44" height="34" rx="9" fill="#DCE6FB"/>
+    <rect x="202" y="685" width="176" height="66" rx="18" fill="#FFFFFF"/><rect x="268" y="701" width="44" height="34" rx="9" fill="#DCE6FB"/>
+    <rect x="843" y="685" width="176" height="66" rx="18" fill="#FFFFFF"/><rect x="909" y="701" width="44" height="34" rx="9" fill="#DCE6FB"/>
+    <rect x="202" y="766" width="176" height="66" rx="18" fill="#FFFFFF"/><rect x="268" y="782" width="44" height="34" rx="9" fill="#DCE6FB"/>
+    <rect x="843" y="766" width="176" height="66" rx="18" fill="#FFFFFF"/><rect x="909" y="782" width="44" height="34" rx="9" fill="#DCE6FB"/>
+    <rect x="202" y="848" width="176" height="66" rx="18" fill="#FFFFFF"/><rect x="268" y="864" width="44" height="34" rx="9" fill="#DCE6FB"/>
+    <rect x="843" y="848" width="176" height="66" rx="18" fill="#FFFFFF"/><rect x="909" y="864" width="44" height="34" rx="9" fill="#DCE6FB"/>
+    <rect x="472" y="150" width="277" height="300" rx="22" fill="#131C3F"/>
+    <rect x="535" y="176" width="151" height="88" rx="12" fill="#8E9ABD"/>
+    <circle cx="610" cy="314" r="60" fill="#2C3866"/><circle cx="610" cy="314" r="35" fill="#04081A"/><circle cx="598" cy="301" r="11" fill="#FFFFFF"/>
+    <g stroke="#DCE6FB" stroke-width="15" stroke-linecap="round" stroke-dasharray="0 37.6"><path d="M494 188v232M727 188v232"/></g>
+    <rect x="435" y="427" width="351" height="90" rx="22" fill="#163AAB"/>
+    <rect x="359" y="560" width="503" height="307" rx="50" fill="#163AAB"/>
+    <rect x="340" y="477" width="541" height="145" rx="45" fill="#1F4FE0"/>
+    <rect x="366" y="609" width="490" height="245" rx="65" fill="#0F4A4C"/>
+    <circle cx="491" cy="731" r="77" fill="#131C3F" stroke="#FFFFFF" stroke-width="16"/><circle cx="730" cy="731" r="77" fill="#131C3F" stroke="#FFFFFF" stroke-width="16"/>
+    <path d="M457 745q34-44 68 0M696 745q34-44 68 0" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+  </svg>
+  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="360" y="112" font-size="64" font-weight="800" fill="#131C3F">SMARS <tspan fill="#1F4FE0">Control</tspan></text>
+    <text x="363" y="158" font-size="27" fill="#131C3F">Drive a real robot with your thumb</text>
+    <g font-size="19" font-weight="600" fill="#131C3F">
+      <circle cx="371" cy="203" r="7" fill="#1F4FE0"/><text x="387" y="210">Live video</text>
+      <circle cx="510" cy="203" r="7" fill="#E02B3C"/><text x="526" y="210">Follows red objects</text>
+      <circle cx="733" cy="203" r="7" fill="#0F4A4C"/><text x="749" y="210">Simulation</text>
+    </g>
+  </g>
+</svg>
